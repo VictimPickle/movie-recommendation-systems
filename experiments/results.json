@@ -1,0 +1,910 @@
+{
+  "protocol": "global chronological 70/15/15 by rating timestamp, all unseen items",
+  "inputs_sha256": {
+    "movies.csv": "5a5f32dd9bb3797b8e728a1b98958789d2b13f294a69fdfbc5727f8a9611aa07",
+    "ratings.csv": "aa289ca83157595d0df6aea1be6a4ded676ddc4385472e8313a8ed9805352646"
+  },
+  "random_seed": 42,
+  "k": 10,
+  "relevance_threshold": 4,
+  "cutoffs_utc_epoch": [
+    1376822969,
+    1479542662
+  ],
+  "split_sizes": [
+    70585,
+    15125,
+    15126
+  ],
+  "catalog_items": 9742,
+  "tags_in_source": 0,
+  "validation_fit": {
+    "training_seconds": 0.5001112999743782,
+    "python_peak_mib": 20.793660163879395,
+    "sparse_nnz": 70585
+  },
+  "test_fit": {
+    "training_seconds": 0.4734876999864355,
+    "python_peak_mib": 22.529471397399902,
+    "sparse_nnz": 85710
+  },
+  "validation": {
+    "hybrid": {
+      "precision": 0.28490566037735854,
+      "recall": 0.06276079226290517,
+      "ndcg": 0.3064534077012618,
+      "map": 0.18411987121892784,
+      "hit_rate": 0.7830188679245284,
+      "diversity": 0.6966353690975644,
+      "novelty_bits": 9.500200392789,
+      "mean_train_count": 127.23113207547173,
+      "long_tail_share": 0.006603773584905661,
+      "users": 106,
+      "coverage": 0.011496612605214535,
+      "ranking_p50_ms": 1.437600003555417,
+      "ranking_p95_ms": 4.042900021886453,
+      "cohorts": {
+        "0": {
+          "precision": 0.321978021978022,
+          "recall": 0.07181552155506064,
+          "ndcg": 0.34488842290936766,
+          "map": 0.20967076574219434,
+          "hit_rate": 0.8461538461538461,
+          "diversity": 0.7500705767660438,
+          "novelty_bits": 9.192687410929908,
+          "mean_train_count": 141.20000000000005,
+          "long_tail_share": 0.0,
+          "users": 91
+        },
+        "1-19": {
+          "precision": 0.1,
+          "recall": 0.007352941176470588,
+          "ndcg": 0.15744006533381547,
+          "map": 0.075,
+          "hit_rate": 0.5,
+          "diversity": 0.4297465590533558,
+          "novelty_bits": 11.466741251902397,
+          "mean_train_count": 37.25,
+          "long_tail_share": 0.05,
+          "users": 2
+        },
+        "20+": {
+          "precision": 0.05384615384615384,
+          "recall": 0.007901972000345247,
+          "ndcg": 0.06033343083951231,
+          "map": 0.022051282051282053,
+          "hit_rate": 0.38461538461538464,
+          "diversity": 0.36364873234808787,
+          "novelty_bits": 11.350246518246754,
+          "mean_train_count": 43.292307692307695,
+          "long_tail_share": 0.04615384615384615,
+          "users": 13
+        }
+      }
+    },
+    "hybrid_popularity_heavy": {
+      "precision": 0.28867924528301886,
+      "recall": 0.06561317850041905,
+      "ndcg": 0.3095647385293563,
+      "map": 0.18528713686732556,
+      "hit_rate": 0.8018867924528302,
+      "diversity": 0.6950773075412192,
+      "novelty_bits": 9.44831483630646,
+      "mean_train_count": 128.5471698113208,
+      "long_tail_share": 0.0018867924528301887,
+      "users": 106,
+      "coverage": 0.01047012933689181,
+      "ranking_p50_ms": 1.4222499739844352,
+      "ranking_p95_ms": 3.564474973245524,
+      "cohorts": {
+        "0": {
+          "precision": 0.321978021978022,
+          "recall": 0.07181552155506064,
+          "ndcg": 0.34488842290936766,
+          "map": 0.20967076574219434,
+          "hit_rate": 0.8461538461538461,
+          "diversity": 0.7500705767660438,
+          "novelty_bits": 9.192687410929908,
+          "mean_train_count": 141.20000000000005,
+          "long_tail_share": 0.0,
+          "users": 91
+        },
+        "1-19": {
+          "precision": 0.15,
+          "recall": 0.011029411764705883,
+          "ndcg": 0.19663919982315314,
+          "map": 0.1,
+          "hit_rate": 0.5,
+          "diversity": 0.45830818747757684,
+          "novelty_bits": 10.833985321277115,
+          "mean_train_count": 60.0,
+          "long_tail_share": 0.0,
+          "users": 2
+        },
+        "20+": {
+          "precision": 0.07692307692307693,
+          "recall": 0.030594279692652937,
+          "ndcg": 0.07967210767023092,
+          "map": 0.027722832722832727,
+          "hit_rate": 0.5384615384615384,
+          "diversity": 0.34655044143877617,
+          "novelty_bits": 11.024526739331463,
+          "mean_train_count": 50.52307692307692,
+          "long_tail_share": 0.015384615384615385,
+          "users": 13
+        }
+      }
+    }
+  },
+  "selected_weights": {
+    "bayesian": 0.6,
+    "content": 0.1,
+    "user_knn": 0.1,
+    "item_knn": 0.1,
+    "svd": 0.1
+  },
+  "test": {
+    "popular": {
+      "precision": 0.23854166666666665,
+      "recall": 0.06279705629988433,
+      "ndcg": 0.26980492137119216,
+      "map": 0.17417328042328042,
+      "hit_rate": 0.65625,
+      "diversity": 0.698385060288259,
+      "novelty_bits": 8.761012518257496,
+      "mean_train_count": 223.5739583333334,
+      "long_tail_share": 0.0,
+      "users": 96,
+      "coverage": 0.006877437897762267,
+      "ranking_p50_ms": 1.5024500316940248,
+      "ranking_p95_ms": 2.1044750028522685,
+      "cohorts": {
+        "1-19": {
+          "precision": 0.7,
+          "recall": 0.14,
+          "ndcg": 0.7534494445524138,
+          "map": 0.5791666666666667,
+          "hit_rate": 1.0,
+          "diversity": 0.7008715491129999,
+          "novelty_bits": 8.655737519644607,
+          "mean_train_count": 237.4,
+          "long_tail_share": 0.0,
+          "users": 1
+        },
+        "20+": {
+          "precision": 0.06206896551724138,
+          "recall": 0.037123193518628896,
+          "ndcg": 0.0746999184938367,
+          "map": 0.04873152709359606,
+          "hit_rate": 0.20689655172413793,
+          "diversity": 0.6926404136931683,
+          "novelty_bits": 9.004234066776934,
+          "mean_train_count": 191.63103448275862,
+          "long_tail_share": 0.0,
+          "users": 29
+        },
+        "0": {
+          "precision": 0.3090909090909091,
+          "recall": 0.07290825443558571,
+          "ndcg": 0.34820492986001167,
+          "map": 0.22315536315536316,
+          "hit_rate": 0.8484848484848485,
+          "diversity": 0.700871549113,
+          "novelty_bits": 8.655737519644605,
+          "mean_train_count": 237.40000000000003,
+          "long_tail_share": 0.0,
+          "users": 66
+        }
+      }
+    },
+    "bayesian": {
+      "precision": 0.21458333333333335,
+      "recall": 0.055261189578211765,
+      "ndcg": 0.2618528663789851,
+      "map": 0.16314277447089945,
+      "hit_rate": 0.65625,
+      "diversity": 0.7449632906879571,
+      "novelty_bits": 9.331913400164785,
+      "mean_train_count": 161.56666666666666,
+      "long_tail_share": 0.0,
+      "users": 96,
+      "coverage": 0.00544036132211045,
+      "ranking_p50_ms": 1.450299983844161,
+      "ranking_p95_ms": 1.78797502303496,
+      "cohorts": {
+        "1-19": {
+          "precision": 0.5,
+          "recall": 0.1,
+          "ndcg": 0.5868924718493931,
+          "map": 0.37964285714285717,
+          "hit_rate": 1.0,
+          "diversity": 0.7584655111130703,
+          "novelty_bits": 9.184136258905156,
+          "mean_train_count": 173.3,
+          "long_tail_share": 0.0,
+          "users": 1
+        },
+        "20+": {
+          "precision": 0.08275862068965519,
+          "recall": 0.03876355584211305,
+          "ndcg": 0.11949674981480976,
+          "map": 0.07683771209633279,
+          "hit_rate": 0.3103448275862069,
+          "diversity": 0.7137685055678682,
+          "novelty_bits": 9.673329554109447,
+          "mean_train_count": 134.4586206896552,
+          "long_tail_share": 0.0,
+          "users": 29
+        },
+        "0": {
+          "precision": 0.26818181818181824,
+          "recall": 0.06183228909222805,
+          "ndcg": 0.31947843872581344,
+          "map": 0.19778439153439153,
+          "hit_rate": 0.803030303030303,
+          "diversity": 0.7584655111130704,
+          "novelty_bits": 9.184136258905156,
+          "mean_train_count": 173.29999999999995,
+          "long_tail_share": 0.0,
+          "users": 66
+        }
+      },
+      "rmse_with_fallback": 1.0617404759189344,
+      "mae_with_fallback": 0.8312182242357836,
+      "explicit_support": 1.0
+    },
+    "historical_activity": {
+      "precision": 0.2916666666666667,
+      "recall": 0.08177099465300212,
+      "ndcg": 0.3367419450735434,
+      "map": 0.2187854111552028,
+      "hit_rate": 0.8020833333333334,
+      "diversity": 0.6396930988010255,
+      "novelty_bits": 10.165011211831166,
+      "mean_train_count": 121.49687499999999,
+      "long_tail_share": 0.0,
+      "users": 96,
+      "coverage": 0.006158899609936358,
+      "ranking_p50_ms": 1.8744499830063432,
+      "ranking_p95_ms": 2.188450001995079,
+      "cohorts": {
+        "1-19": {
+          "precision": 0.5,
+          "recall": 0.1,
+          "ndcg": 0.5837154733670049,
+          "map": 0.3726984126984127,
+          "hit_rate": 1.0,
+          "diversity": 0.6463530939290321,
+          "novelty_bits": 10.002459591487227,
+          "mean_train_count": 133.3,
+          "long_tail_share": 0.0,
+          "users": 1
+        },
+        "20+": {
+          "precision": 0.15517241379310345,
+          "recall": 0.07769920674445469,
+          "ndcg": 0.1929167206785969,
+          "map": 0.12055509943440977,
+          "hit_rate": 0.5172413793103449,
+          "diversity": 0.6243062135052864,
+          "novelty_bits": 10.540561507108544,
+          "mean_train_count": 94.22758620689656,
+          "long_tail_share": 0.0,
+          "users": 29
+        },
+        "0": {
+          "precision": 0.3484848484848485,
+          "recall": 0.08328391653180331,
+          "ndcg": 0.3961958538486946,
+          "map": 0.25961519961519963,
+          "hit_rate": 0.9242424242424242,
+          "diversity": 0.646353093929032,
+          "novelty_bits": 10.002459591487224,
+          "mean_train_count": 133.29999999999995,
+          "long_tail_share": 0.0,
+          "users": 66
+        }
+      }
+    },
+    "content": {
+      "precision": 0.19583333333333333,
+      "recall": 0.04382071608653763,
+      "ndcg": 0.23304107636285912,
+      "map": 0.14182126322751323,
+      "hit_rate": 0.6145833333333334,
+      "diversity": 0.5468221846155248,
+      "novelty_bits": 10.454717793735929,
+      "mean_train_count": 125.16458333333333,
+      "long_tail_share": 0.12291666666666667,
+      "users": 96,
+      "coverage": 0.020324368712789982,
+      "ranking_p50_ms": 1.5580500185023993,
+      "ranking_p95_ms": 2.0103499991819263,
+      "cohorts": {
+        "1-19": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "ndcg": 0.0,
+          "map": 0.0,
+          "hit_rate": 0.0,
+          "diversity": -2.220446049250313e-16,
+          "novelty_bits": 11.356212989757273,
+          "mean_train_count": 38.5,
+          "long_tail_share": 0.0,
+          "users": 1
+        },
+        "20+": {
+          "precision": 0.03793103448275861,
+          "recall": 0.004339919455881438,
+          "ndcg": 0.04435746120450983,
+          "map": 0.019347290640394088,
+          "hit_rate": 0.20689655172413793,
+          "diversity": 0.08400710309061188,
+          "novelty_bits": 13.315300073143158,
+          "mean_train_count": 18.603448275862068,
+          "long_tail_share": 0.40689655172413797,
+          "users": 29
+        },
+        "0": {
+          "precision": 0.26818181818181824,
+          "recall": 0.06183228909222805,
+          "ndcg": 0.31947843872581344,
+          "map": 0.19778439153439153,
+          "hit_rate": 0.803030303030303,
+          "diversity": 0.7584655111130704,
+          "novelty_bits": 9.184136258905156,
+          "mean_train_count": 173.29999999999995,
+          "long_tail_share": 0.0,
+          "users": 66
+        }
+      }
+    },
+    "user_knn": {
+      "precision": 0.19895833333333335,
+      "recall": 0.04460900002998928,
+      "ndcg": 0.2343438715447317,
+      "map": 0.1433254794973545,
+      "hit_rate": 0.6145833333333334,
+      "diversity": 0.7253495296155673,
+      "novelty_bits": 10.058002489148269,
+      "mean_train_count": 128.1989583333333,
+      "long_tail_share": 0.012499999999999999,
+      "users": 96,
+      "coverage": 0.019297885444467255,
+      "ranking_p50_ms": 1.427100010914728,
+      "ranking_p95_ms": 1.6998249775497243,
+      "cohorts": {
+        "1-19": {
+          "precision": 0.2,
+          "recall": 0.04,
+          "ndcg": 0.20483424751859086,
+          "map": 0.08333333333333333,
+          "hit_rate": 1.0,
+          "diversity": 0.5317503539747125,
+          "novelty_bits": 12.850438672404431,
+          "mean_train_count": 14.3,
+          "long_tail_share": 0.1,
+          "users": 1
+        },
+        "20+": {
+          "precision": 0.041379310344827586,
+          "recall": 0.005570100785928288,
+          "ndcg": 0.04160691258179184,
+          "map": 0.021453201970443345,
+          "hit_rate": 0.1724137931034483,
+          "diversity": 0.6566579570916246,
+          "novelty_bits": 11.950510593037551,
+          "mean_train_count": 29.48275862068965,
+          "long_tail_share": 0.03793103448275863,
+          "users": 29
+        },
+        "0": {
+          "precision": 0.26818181818181824,
+          "recall": 0.06183228909222805,
+          "ndcg": 0.31947843872581344,
+          "map": 0.19778439153439153,
+          "hit_rate": 0.803030303030303,
+          "diversity": 0.7584655111130704,
+          "novelty_bits": 9.184136258905156,
+          "mean_train_count": 173.29999999999995,
+          "long_tail_share": 0.0,
+          "users": 66
+        }
+      },
+      "rmse_with_fallback": 1.0721527579351409,
+      "mae_with_fallback": 0.8383378363988265,
+      "explicit_support": 0.11225704085680285
+    },
+    "item_knn": {
+      "precision": 0.20833333333333334,
+      "recall": 0.0515310550920289,
+      "ndcg": 0.25236958320445163,
+      "map": 0.15722304894179895,
+      "hit_rate": 0.6458333333333334,
+      "diversity": 0.7399049762167541,
+      "novelty_bits": 10.079606069772055,
+      "mean_train_count": 140.56979166666665,
+      "long_tail_share": 0.1125,
+      "users": 96,
+      "coverage": 0.018374050502976802,
+      "ranking_p50_ms": 1.445300003979355,
+      "ranking_p95_ms": 1.9250500336056575,
+      "cohorts": {
+        "1-19": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "ndcg": 0.0,
+          "map": 0.0,
+          "hit_rate": 0.0,
+          "diversity": 0.6531559751075758,
+          "novelty_bits": 10.829792449822584,
+          "mean_train_count": 63.0,
+          "long_tail_share": 0.0,
+          "users": 1
+        },
+        "20+": {
+          "precision": 0.0793103448275862,
+          "recall": 0.029863800301645614,
+          "ndcg": 0.10834148385254011,
+          "map": 0.07033251231527095,
+          "hit_rate": 0.3103448275862069,
+          "diversity": 0.7006551037323506,
+          "novelty_bits": 12.091703350363947,
+          "mean_train_count": 68.7551724137931,
+          "long_tail_share": 0.3724137931034483,
+          "users": 29
+        },
+        "0": {
+          "precision": 0.26818181818181824,
+          "recall": 0.06183228909222805,
+          "ndcg": 0.31947843872581344,
+          "map": 0.19778439153439153,
+          "hit_rate": 0.803030303030303,
+          "diversity": 0.7584655111130704,
+          "novelty_bits": 9.184136258905156,
+          "mean_train_count": 173.29999999999995,
+          "long_tail_share": 0.0,
+          "users": 66
+        }
+      },
+      "rmse_with_fallback": 1.0920991679106584,
+      "mae_with_fallback": 0.8571119301168966,
+      "explicit_support": 0.13804046013486712
+    },
+    "svd": {
+      "precision": 0.21666666666666665,
+      "recall": 0.05587133769352278,
+      "ndcg": 0.25436428114930115,
+      "map": 0.15558118386243389,
+      "hit_rate": 0.6979166666666666,
+      "diversity": 0.7436674836993155,
+      "novelty_bits": 9.362859377830086,
+      "mean_train_count": 158.57604166666667,
+      "long_tail_share": 0.0,
+      "users": 96,
+      "coverage": 0.01283104085403408,
+      "ranking_p50_ms": 1.464799977838993,
+      "ranking_p95_ms": 1.9479500042507425,
+      "cohorts": {
+        "1-19": {
+          "precision": 0.2,
+          "recall": 0.04,
+          "ndcg": 0.2984900352767555,
+          "map": 0.13333333333333333,
+          "hit_rate": 1.0,
+          "diversity": 0.6953965421376439,
+          "novelty_bits": 9.467567349625162,
+          "mean_train_count": 143.4,
+          "long_tail_share": 0.0,
+          "users": 1
+        },
+        "20+": {
+          "precision": 0.1,
+          "recall": 0.042852322016935736,
+          "ndcg": 0.1046518620397401,
+          "map": 0.06029967159277504,
+          "hit_rate": 0.4482758620689655,
+          "diversity": 0.7116537296391032,
+          "novelty_bits": 9.765997925321479,
+          "mean_train_count": 125.58965517241377,
+          "long_tail_share": 0.0,
+          "users": 29
+        },
+        "0": {
+          "precision": 0.26818181818181824,
+          "recall": 0.06183228909222805,
+          "ndcg": 0.31947843872581344,
+          "map": 0.19778439153439153,
+          "hit_rate": 0.803030303030303,
+          "diversity": 0.7584655111130704,
+          "novelty_bits": 9.184136258905156,
+          "mean_train_count": 173.29999999999995,
+          "long_tail_share": 0.0,
+          "users": 66
+        }
+      },
+      "rmse_with_fallback": 1.059827586743981,
+      "mae_with_fallback": 0.8281875217534767,
+      "explicit_support": 0.14114769271453126
+    },
+    "hybrid": {
+      "precision": 0.21041666666666667,
+      "recall": 0.04785220904040561,
+      "ndcg": 0.24906324834483604,
+      "map": 0.15129340277777778,
+      "hit_rate": 0.6666666666666666,
+      "diversity": 0.6432036689482549,
+      "novelty_bits": 9.724296906878097,
+      "mean_train_count": 140.36666666666665,
+      "long_tail_share": 0.0031250000000000006,
+      "users": 96,
+      "coverage": 0.01519195237117635,
+      "ranking_p50_ms": 1.5251000004354864,
+      "ranking_p95_ms": 4.103450002730824,
+      "cohorts": {
+        "1-19": {
+          "precision": 0.1,
+          "recall": 0.02,
+          "ndcg": 0.11004588314904008,
+          "map": 0.03333333333333333,
+          "hit_rate": 1.0,
+          "diversity": 0.23043774810497283,
+          "novelty_bits": 11.055267840920648,
+          "mean_train_count": 61.7,
+          "long_tail_share": 0.0,
+          "users": 1
+        },
+        "20+": {
+          "precision": 0.08275862068965517,
+          "recall": 0.016995896130754765,
+          "ndcg": 0.09360168972591477,
+          "map": 0.04955391351943075,
+          "hit_rate": 0.3448275862068966,
+          "diversity": 0.395116921981547,
+          "novelty_bits": 10.907732487297805,
+          "mean_train_count": 68.12758620689655,
+          "long_tail_share": 0.010344827586206898,
+          "users": 29
+        },
+        "0": {
+          "precision": 0.26818181818181824,
+          "recall": 0.06183228909222805,
+          "ndcg": 0.31947843872581344,
+          "map": 0.19778439153439153,
+          "hit_rate": 0.803030303030303,
+          "diversity": 0.7584655111130704,
+          "novelty_bits": 9.184136258905156,
+          "mean_train_count": 173.29999999999995,
+          "long_tail_share": 0.0,
+          "users": 66
+        }
+      }
+    },
+    "legacy_genres": {
+      "precision": 0.1885416666666667,
+      "recall": 0.042714713310687526,
+      "ndcg": 0.22473147546970615,
+      "map": 0.13848668981481482,
+      "hit_rate": 0.5729166666666666,
+      "diversity": 0.6161427573387445,
+      "novelty_bits": 10.928467407656692,
+      "mean_train_count": 120.97812499999998,
+      "long_tail_share": 0.23750000000000002,
+      "users": 96,
+      "coverage": 0.0074933278587559025,
+      "ranking_p50_ms": 1.4694499841425568,
+      "ranking_p95_ms": 1.9726500031538308,
+      "cohorts": {
+        "1-19": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "ndcg": 0.0,
+          "map": 0.0,
+          "hit_rate": 0.0,
+          "diversity": 0.2178247019984556,
+          "novelty_bits": 14.735895710602795,
+          "mean_train_count": 3.3,
+          "long_tail_share": 0.7,
+          "users": 1
+        },
+        "20+": {
+          "precision": 0.013793103448275864,
+          "recall": 0.0006786688875500584,
+          "ndcg": 0.016849816868555217,
+          "map": 0.008308702791461411,
+          "hit_rate": 0.06896551724137931,
+          "diversity": 0.3059709058295993,
+          "novelty_bits": 14.767033873679285,
+          "mean_train_count": 5.958620689655174,
+          "long_tail_share": 0.7620689655172415,
+          "users": 29
+        },
+        "0": {
+          "precision": 0.26818181818181824,
+          "recall": 0.06183228909222805,
+          "ndcg": 0.31947843872581344,
+          "map": 0.19778439153439153,
+          "hit_rate": 0.803030303030303,
+          "diversity": 0.7584655111130704,
+          "novelty_bits": 9.184136258905156,
+          "mean_train_count": 173.29999999999995,
+          "long_tail_share": 0.0,
+          "users": 66
+        }
+      }
+    },
+    "legacy_pearson": {
+      "precision": 0.19270833333333334,
+      "recall": 0.04586952636966885,
+      "ndcg": 0.22854301192211038,
+      "map": 0.1388930224867725,
+      "hit_rate": 0.625,
+      "diversity": 0.7352658633155698,
+      "novelty_bits": 10.137471435333909,
+      "mean_train_count": 127.40104166666664,
+      "long_tail_share": 0.009375,
+      "users": 96,
+      "coverage": 0.019195237117634982,
+      "ranking_p50_ms": 1.411400007782504,
+      "ranking_p95_ms": 1.548525004182011,
+      "cohorts": {
+        "1-19": {
+          "precision": 0.1,
+          "recall": 0.02,
+          "ndcg": 0.06625422345438903,
+          "map": 0.01111111111111111,
+          "hit_rate": 1.0,
+          "diversity": 0.7749419688041791,
+          "novelty_bits": 12.194967103645808,
+          "mean_train_count": 23.4,
+          "long_tail_share": 0.0,
+          "users": 1
+        },
+        "20+": {
+          "precision": 0.02413793103448276,
+          "recall": 0.010432532806936522,
+          "ndcg": 0.02718268845394883,
+          "map": 0.009270662287903667,
+          "hit_rate": 0.20689655172413793,
+          "diversity": 0.681098523311306,
+          "novelty_bits": 12.236182675885148,
+          "mean_train_count": 26.52758620689655,
+          "long_tail_share": 0.03103448275862069,
+          "users": 29
+        },
+        "0": {
+          "precision": 0.26818181818181824,
+          "recall": 0.06183228909222805,
+          "ndcg": 0.31947843872581344,
+          "map": 0.19778439153439153,
+          "hit_rate": 0.803030303030303,
+          "diversity": 0.7584655111130704,
+          "novelty_bits": 9.184136258905156,
+          "mean_train_count": 173.29999999999995,
+          "long_tail_share": 0.0,
+          "users": 66
+        }
+      },
+      "rmse_with_fallback": 1.0636580230082033,
+      "mae_with_fallback": 0.8331207361987726,
+      "explicit_support": 0.08885362951209837
+    },
+    "hybrid_mmr": {
+      "precision": 0.13333333333333333,
+      "recall": 0.027094310095952895,
+      "ndcg": 0.18349357166346061,
+      "map": 0.09288566468253968,
+      "hit_rate": 0.6770833333333334,
+      "diversity": 0.8638023218677638,
+      "novelty_bits": 10.30880918526892,
+      "mean_train_count": 95.68750000000001,
+      "long_tail_share": 0.0010416666666666667,
+      "users": 96,
+      "coverage": 0.01632108396633135,
+      "ranking_p50_ms": 3.8509999867528677,
+      "ranking_p95_ms": 6.480524985818192,
+      "cohorts": {
+        "1-19": {
+          "precision": 0.1,
+          "recall": 0.02,
+          "ndcg": 0.11004588314904008,
+          "map": 0.03333333333333333,
+          "hit_rate": 1.0,
+          "diversity": 0.6611922271040735,
+          "novelty_bits": 10.838034918635426,
+          "mean_train_count": 71.1,
+          "long_tail_share": 0.0,
+          "users": 1
+        },
+        "20+": {
+          "precision": 0.07241379310344828,
+          "recall": 0.01364468341271684,
+          "ndcg": 0.08281925773897648,
+          "map": 0.043453749315818274,
+          "hit_rate": 0.3793103448275862,
+          "diversity": 0.740557201687717,
+          "novelty_bits": 10.974073393593319,
+          "mean_train_count": 62.368965517241364,
+          "long_tail_share": 0.003448275862068966,
+          "users": 29
+        },
+        "0": {
+          "precision": 0.16060606060606064,
+          "recall": 0.0331114840945862,
+          "ndcg": 0.22884209881989181,
+          "map": 0.11550805675805675,
+          "hit_rate": 0.803030303030303,
+          "diversity": 0.9210253306554161,
+          "novelty_bits": 10.008477552317794,
+          "mean_train_count": 110.70000000000002,
+          "long_tail_share": 0.0,
+          "users": 66
+        }
+      }
+    },
+    "hybrid_without_collaborative": {
+      "precision": 0.209375,
+      "recall": 0.04681657372942764,
+      "ndcg": 0.2458503670244243,
+      "map": 0.15084242724867725,
+      "hit_rate": 0.65625,
+      "diversity": 0.619591427660017,
+      "novelty_bits": 9.69736203267591,
+      "mean_train_count": 139.79791666666665,
+      "long_tail_share": 0.0,
+      "users": 96,
+      "coverage": 0.013344282488195443,
+      "ranking_p50_ms": 1.5101500030141324,
+      "ranking_p95_ms": 2.655650008819066,
+      "cohorts": {
+        "1-19": {
+          "precision": 0.2,
+          "recall": 0.04,
+          "ndcg": 0.1487639058405727,
+          "map": 0.04,
+          "hit_rate": 1.0,
+          "diversity": 0.09786849017187928,
+          "novelty_bits": 10.640440314602115,
+          "mean_train_count": 74.1,
+          "long_tail_share": 0.0,
+          "users": 1
+        },
+        "20+": {
+          "precision": 0.07586206896551725,
+          "recall": 0.012877930963379426,
+          "ndcg": 0.08163084043449897,
+          "map": 0.04783114395183361,
+          "hit_rate": 0.3103448275862069,
+          "diversity": 0.3215236148871418,
+          "novelty_bits": 10.832873163260167,
+          "mean_train_count": 65.81724137931033,
+          "long_tail_share": 0.0,
+          "users": 29
+        },
+        "0": {
+          "precision": 0.26818181818181824,
+          "recall": 0.06183228909222805,
+          "ndcg": 0.31947843872581344,
+          "map": 0.19778439153439153,
+          "hit_rate": 0.803030303030303,
+          "diversity": 0.7584655111130704,
+          "novelty_bits": 9.184136258905156,
+          "mean_train_count": 173.29999999999995,
+          "long_tail_share": 0.0,
+          "users": 66
+        }
+      }
+    },
+    "hybrid_without_content": {
+      "precision": 0.20729166666666665,
+      "recall": 0.05265321049260228,
+      "ndcg": 0.2455169586365442,
+      "map": 0.1497470238095238,
+      "hit_rate": 0.6458333333333334,
+      "diversity": 0.7373071015862088,
+      "novelty_bits": 9.623044164918179,
+      "mean_train_count": 144.77916666666664,
+      "long_tail_share": 0.0,
+      "users": 96,
+      "coverage": 0.010778074317388626,
+      "ranking_p50_ms": 1.5014000236988068,
+      "ranking_p95_ms": 3.2315999997081235,
+      "cohorts": {
+        "1-19": {
+          "precision": 0.1,
+          "recall": 0.02,
+          "ndcg": 0.06943122193677727,
+          "map": 0.0125,
+          "hit_rate": 1.0,
+          "diversity": 0.6862554465946524,
+          "novelty_bits": 10.22316418299429,
+          "mean_train_count": 92.9,
+          "long_tail_share": 0.0,
+          "users": 1
+        },
+        "20+": {
+          "precision": 0.07241379310344828,
+          "recall": 0.032888866455267875,
+          "ndcg": 0.08326275349199218,
+          "map": 0.04515325670498084,
+          "hit_rate": 0.27586206896551724,
+          "diversity": 0.690913881800647,
+          "novelty_bits": 10.60124422625554,
+          "mean_train_count": 81.65862068965518,
+          "long_tail_share": 0.0,
+          "users": 29
+        },
+        "0": {
+          "precision": 0.26818181818181824,
+          "recall": 0.06183228909222805,
+          "ndcg": 0.31947843872581344,
+          "map": 0.19778439153439153,
+          "hit_rate": 0.803030303030303,
+          "diversity": 0.7584655111130704,
+          "novelty_bits": 9.184136258905156,
+          "mean_train_count": 173.29999999999995,
+          "long_tail_share": 0.0,
+          "users": 66
+        }
+      }
+    },
+    "hybrid_popularity_heavy": {
+      "precision": 0.21041666666666667,
+      "recall": 0.04785220904040561,
+      "ndcg": 0.24906324834483604,
+      "map": 0.15129340277777778,
+      "hit_rate": 0.6666666666666666,
+      "diversity": 0.6432036689482549,
+      "novelty_bits": 9.724296906878097,
+      "mean_train_count": 140.36666666666665,
+      "long_tail_share": 0.0031250000000000006,
+      "users": 96,
+      "coverage": 0.01519195237117635,
+      "ranking_p50_ms": 1.5185000374913216,
+      "ranking_p95_ms": 3.8867499970365316,
+      "cohorts": {
+        "1-19": {
+          "precision": 0.1,
+          "recall": 0.02,
+          "ndcg": 0.11004588314904008,
+          "map": 0.03333333333333333,
+          "hit_rate": 1.0,
+          "diversity": 0.23043774810497283,
+          "novelty_bits": 11.055267840920648,
+          "mean_train_count": 61.7,
+          "long_tail_share": 0.0,
+          "users": 1
+        },
+        "20+": {
+          "precision": 0.08275862068965517,
+          "recall": 0.016995896130754765,
+          "ndcg": 0.09360168972591477,
+          "map": 0.04955391351943075,
+          "hit_rate": 0.3448275862068966,
+          "diversity": 0.395116921981547,
+          "novelty_bits": 10.907732487297805,
+          "mean_train_count": 68.12758620689655,
+          "long_tail_share": 0.010344827586206898,
+          "users": 29
+        },
+        "0": {
+          "precision": 0.26818181818181824,
+          "recall": 0.06183228909222805,
+          "ndcg": 0.31947843872581344,
+          "map": 0.19778439153439153,
+          "hit_rate": 0.803030303030303,
+          "diversity": 0.7584655111130704,
+          "novelty_bits": 9.184136258905156,
+          "mean_train_count": 173.29999999999995,
+          "long_tail_share": 0.0,
+          "users": 66
+        }
+      }
+    }
+  },
+  "hybrid_full_request": {
+    "history_items": 2516,
+    "p50_ms": 288.6078000010457,
+    "p95_ms": 329.7082749690162
+  }
+}
