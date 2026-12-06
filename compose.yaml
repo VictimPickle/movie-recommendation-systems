@@ -1,0 +1,18 @@
+services:
+  cinescope:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      TMDB_READ_TOKEN: ${TMDB_READ_TOKEN:-}
+    volumes:
+      - ./data:/app/data:ro
+      - movie-artifacts:/app/artifacts
+    command:
+      - sh
+      - -ec
+      - |
+        python -m recommender.train --data data/ml-latest-small
+        exec python -m uvicorn backend.app:app_factory --factory --host 0.0.0.0
+volumes:
+  movie-artifacts:
